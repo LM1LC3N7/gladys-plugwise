@@ -13,6 +13,8 @@ real Smile yet.**
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
+Plugwise and its logo are trademarks of Plugwise B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Plugwise B.V.
+
 ## How it works
 
 ```

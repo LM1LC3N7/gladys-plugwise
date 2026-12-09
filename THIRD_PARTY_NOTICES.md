@@ -61,3 +61,7 @@ The index guard (`src/guard.js`, taken as is with its tests), the `/data`
 store, the structure of the app, the handler wiring, the retry and pause
 policy and the command checks follow integrations of the same author, under
 the Apache License 2.0 of this repository.
+
+## Trademarks
+
+Plugwise and its logo are trademarks of Plugwise B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Plugwise B.V.

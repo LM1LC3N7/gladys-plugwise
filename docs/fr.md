@@ -25,6 +25,8 @@ votre réseau, sans cloud :
 
 Intégration non officielle, sans lien avec Plugwise.
 
+Plugwise et son logo sont des marques de Plugwise B.V. Cette intégration est non officielle, sans lien avec Plugwise B.V. ni approuvée par Plugwise B.V.
+
 ## Smile pris en charge
 
 - **Smile P1** firmware v4 (et un Smile P1 récent qui répond avec un élément

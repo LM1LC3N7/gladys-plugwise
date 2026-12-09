@@ -52,6 +52,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (plugwise_LG_RGB-120.svg) from the header of https://www.plugwise.com; no press kit or brand rules found (the general terms https://www.plugwise.com/algemene-voorwaarden/ only cover products); owner Plugwise B.V. read in those terms (footer: Copyright © 2025 - Plugwise).
 - **Version**: 0.1.0 set by hand in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag; the first Release (patch) gives 0.1.1.
 - **License**: Apache-2.0, the standard text (no person named), shipped in the

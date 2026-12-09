@@ -23,6 +23,8 @@ on your network, without any cloud:
 
 Unofficial integration, not affiliated with Plugwise.
 
+Plugwise and its logo are trademarks of Plugwise B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Plugwise B.V.
+
 ## Supported Smiles
 
 - **Smile P1** firmware v4 (and a recent Smile P1 answering with a
